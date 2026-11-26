@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="en"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Study for Mock – 20 Marks</title><style>*{box-sizing:border-box}body{font:16px system-ui,sans-serif;background:#f5f4fa;color:#182238;margin:0;padding:24px}main{max-width:1500px;margin:auto}h1{background:#07346c;color:white;padding:18px;border-radius:10px;text-align:center;margin:0}header p{text-align:center;background:#d9effc;padding:12px}section{background:white;border:1px solid #a77bbd;border-radius:9px;margin:12px 0;overflow:hidden;padding:12px}h2{font-size:19px;background:#752492;color:white;margin:-12px -12px 12px;padding:10px}h3{font-size:16px;margin:8px 0}pre{font:13px/1.45 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}table{border-collapse:collapse;width:100%;font-size:12px}td,th{border:1px solid #b9afc4;padding:6px;overflow-wrap:anywhere}th{background:#e8d6f5} .layout{display:grid;grid-template-columns: minmax(0, 44fr) minmax(0,56fr);gap:14px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}article{padding:10px;border:1px solid #86a9cb;border-radius:7px;background:#eef7ff}article:nth-child(2n){background:#e9f8e5} .pink,.purple,.blue,.green,.orange{padding:10px;border:1px solid;margin:6px 0;border-radius:5px}.pink{background:#fce4f0;border-color:#d51b80}.purple{background:#f1def8;border-color:#9b39b4}.blue{background:#e0efff;border-color:#2877c7}.green{background:#e3f7db;border-color:#379c28}.orange{background:#fff0df;border-color:#e98222}.bottom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}li{margin:8px 0}button{padding:8px 16px;cursor:pointer} @media(max-width:950px){.layout,.bottom{display:block}}@media(max-width:550px){body{padding:8px}.cards{display:block}article{margin:8px 0}table{font-size:10px}}@media print{body{padding:0;background:white}button{display:none}section,article{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.layout,.bottom{display:block}}.practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.practice-question p,.practice-question li{line-height:1.55}.practice-question .example{background:#eef7ff;padding:12px;border-radius:6px}.practice-question table{font-size:14px}@media(max-width:850px){.practice-grid{grid-template-columns:1fr}}@media print{.practice-grid{display:block}.practice-question{break-inside:avoid}} </style><main><nav aria-label="Site navigation" style="margin-bottom:12px"><a href="index.html" style="color:#174a89;font-weight:600">← All labs</a></nav><header><h1>Study for Mock – 20 Marks</h1><p>Fundamentals of Object Oriented Programming (5N0541) • Skills Demonstration 1 • Six practice questions</p><button onclick="window.print()">Print study guide</button></header><div class="layout"><div><section><h2>1. Generic Program Template (Java Code)</h2><pre>import java.util.Scanner;
+// import java.util.Random;
+// import java.text.DecimalFormat;
+public class ProgramName {
+    public static void main(String[] args) {
+        // DECLARE AND INITIALISE
+        Scanner keyboard = new Scanner(System.in);
+        int number = 1, grandCount = 0;
+        double grandTotal = 0;
+        String again;
+        // DO-WHILE: repeat customers/players
+        do {
+            // RESET INDIVIDUAL VARIABLES
+            int count = 0;
+            double total = 0;
+            System.out.println("Number: " + number);
+            // INPUT AND CONVERSION
+            System.out.print("Enter quantity: ");
+            int quantity = Integer.parseInt(keyboard.nextLine());
+            // DISPLAY MENU
+            System.out.println("1. Option One");
+            System.out.println("2. Option Two");
+            // FOR LOOP: process each item/round
+            for (int loop = 1; loop &lt;= quantity; loop++) {
+                System.out.print(loop + " of " + quantity + ": ");
+                int choice = Integer.parseInt(keyboard.nextLine());
+                // SELECTION
+                if (choice == 1) {
+                    System.out.println("Option One");
+                    total += 10;
+                    count++;
+                } else if (choice == 2) {
+                    System.out.println("Option Two");
+                    total += 20;
+                    count++;
+                } else {
+                    System.out.println("Invalid choice");
+                }
+            } // End for
+            // INDIVIDUAL RESULTS
+            System.out.println("===== RESULTS =====");
+            System.out.println("Number: " + number);
+            System.out.println("Count: " + count);
+            System.out.println("Total: " + total);
+            // UPDATE OVERALL TOTALS
+            grandCount += count;
+            grandTotal += total;
+            // ASK TO CONTINUE
+            System.out.print("Continue? (Y/N): ");
+            again = keyboard.nextLine();
+            if (again.equalsIgnoreCase("Y")) {
+                number++;
+            }
+        } while (again.equalsIgnoreCase("Y"));
+        // FINAL SESSION SUMMARY
+        System.out.println("===== FINAL SUMMARY =====");
+        System.out.println("Total count: " + grandCount);
+        System.out.println("Grand total: " + grandTotal);
+        System.out.println("Program closed.");
+    }
+}</pre></section></div><div><section><h2>2. Program Plan (Step by Step)</h2><div class="pink">1. Import libraries and create class and main method.</div><div class="purple">2. Declare Scanner keyboard, number, grandCount, grandTotal, again and any constants or objects.</div><div class="blue"><b>3. DO-WHILE — repeat customers/players</b><div class="purple">4. Reset individual variables and display number.</div><div class="purple">5. Ask for quantity, convert String to int and display menu.</div><div class="green"><b>6. FOR LOOP — each item/round</b><p>Read choice and convert to int. Use if / else if / else. For valid choices display result, calculate, update total and increase count. For invalid choices display error without updating totals.</p></div><div class="orange">7. Display individual results.</div><div class="orange">8. Update overall totals.</div><div class="pink">9. Ask to continue (Y/N); increase number if Y.</div>10. End do-while loop.</div><div class="pink">11. Display final summary.</div></section><section><h2>3. Variable Names for Each Question</h2><table><tr><th>Generic</th><th>Pizza Shop</th><th>Treasure Hunt</th><th>Car Wash</th><th>Gym Tracker</th><th>Hotel Booking</th></tr><tr><td>number</td><td>customerNumber</td><td>playerNumber</td><td>customerNumber</td><td>userNumber</td><td>customerNumber</td></tr><tr><td>quantity</td><td>pizzaQuantity</td><td>locations</td><td>carQuantity</td><td>exercises</td><td>roomQuantity</td></tr><tr><td>choice</td><td>pizzaChoice</td><td>locationChoice</td><td>washChoice</td><td>exerciseChoice</td><td>roomChoice</td></tr><tr><td>count</td><td>pizzasSold</td><td>locationsExplored</td><td>carsWashed</td><td>exercisesDone</td><td>roomsBooked</td></tr><tr><td>total</td><td>bill</td><td>points</td><td>bill</td><td>calories</td><td>bill</td></tr><tr><td>grandCount</td><td>totalPizzas</td><td>totalLocations</td><td>totalCars</td><td>totalExercises</td><td>totalRooms</td></tr><tr><td>grandTotal</td><td>totalMoney</td><td>totalPoints</td><td>totalMoney</td><td>totalCalories</td><td>totalMoney</td></tr></table><p><strong>Guess the Number:</strong> playerNumber (int), secretNumber (int), guess (int), attemptsUsed (int), won (boolean), totalGames (int), totalWins (int), totalLosses (int), again (String). Use a fixed five-attempt loop rather than asking for quantity.</p></section><section><h2>4. Processing Code for Each Question (inside the for loop)</h2><div class="cards"><article><h3>Q1 — Guess the Number</h3><p>Before the do-while loop: create Random and overall counters. Inside the do-while, before the for loop:</p><pre>int secretNumber = random.nextInt(10) + 1;
+boolean won = false;
+int attemptsUsed = 0;</pre><p>Inside the for loop (five attempts, using loop as the counter):</p><pre>int guess = Integer.parseInt(keyboard.nextLine());
+attemptsUsed++;
+if (guess == secretNumber) {
+    won = true;
+    System.out.println("Correct!");
+    break;
+} else if (guess &lt; secretNumber) {
+    System.out.println("Too low!");
+} else {
+    System.out.println("Too high!");
+}</pre><p>After the for loop:</p><pre>totalGames++;
+if (won) {
+    totalWins++;
+} else {
+    totalLosses++;
+    System.out.println("Secret: " + secretNumber);
+}</pre></article><article><h3>Q2 — Pizza Shop</h3><pre>if (choice == 1) {
+    total += 5.50;
+    count++;
+} else if (choice == 2) {
+    total += 9.00;
+    count++;
+} else {
+    System.out.println("Invalid choice");
+}</pre></article><article><h3>Q3 — Treasure Hunt</h3><pre>if (choice == 1) {
+    total += 10;
+    count++;
+} else if (choice == 2) {
+    total += 20;
+    count++;
+} else if (choice == 3) {
+    total += -5;
+    count++;
+} else {
+    System.out.println("Invalid choice");
+}</pre></article><article><h3>Q4 — Car Wash</h3><pre>if (choice == 1) {
+    total += 8.00;
+    count++;
+} else if (choice == 2) {
+    total += 15.00;
+    count++;
+} else {
+    System.out.println("Invalid choice");
+}</pre></article><article><h3>Q5 — Gym Tracker</h3><pre>if (choice == 1) {
+    total += 50;
+    count++;
+} else if (choice == 2) {
+    total += 100;
+    count++;
+} else if (choice == 3) {
+    total += 75;
+    count++;
+} else {
+    System.out.println("Invalid choice");
+}</pre></article><article><h3>Q6 — Hotel Booking</h3><pre>if (choice == 1) {
+    System.out.print("Enter nights: ");
+    int nights = Integer.parseInt(keyboard.nextLine());
+    total += 50.00 * nights;
+    count++;
+} else if (choice == 2) {
+    System.out.print("Enter nights: ");
+    int nights = Integer.parseInt(keyboard.nextLine());
+    total += 85.00 * nights;
+    count++;
+} else {
+    System.out.println("Invalid choice");
+}</pre></article></div><p>Study note: The generic values 10 and 20 are placeholders. Use int for points/calories and double for money.</p></section></div></div><div class="bottom"><section><h2>5. Additional Code to Remember</h2><table><tr><th>Purpose</th><th>Java code</th></tr><tr><td>Increase counter</td><td>count++;</td></tr><tr><td>Add to total</td><td>total += value;</td></tr><tr><td>Subtract from total</td><td>total -= value;</td></tr><tr><td>Multiply</td><td>total += price * quantity;</td></tr><tr><td>Update overall count</td><td>grandCount += count;</td></tr><tr><td>Update overall total</td><td>grandTotal += total;</td></tr><tr><td>Convert String to int</td><td>Integer.parseInt(text)</td></tr><tr><td>Check Y or y</td><td>again.equalsIgnoreCase("Y")</td></tr><tr><td>Random number 1–3</td><td>random.nextInt(3) + 1</td></tr><tr><td>Constant</td><td>final double PRICE = 5.50;</td></tr></table></section><section><h2>Useful Imports and Objects</h2><h3>Money questions</h3><pre>import java.text.DecimalFormat;
+DecimalFormat df = new DecimalFormat("0.00");
+System.out.println("Total: €" + df.format(total));</pre><h3>Random games</h3><pre>import java.util.Random;
+Random random = new Random();
+int secretNumber = random.nextInt(10) + 1;</pre></section><section><h2>6. Most Important Rules for the Exam</h2><ul><li>Before do-while: overall totals and constants.</li><li>Inside do-while: individual totals and counters reset to zero.</li><li>Before for: ask for quantity and display menu.</li><li>Inside for: read choice, select, calculate and update.</li><li>After for: individual results and update overall totals.</li><li>End of do-while: ask to continue and increase number.</li><li>After do-while: final summary.</li></ul></section></div><section id="practice"><h2>7. Six Exam Practice Questions</h2><p>Use the generic program plan to complete each question. Write one Java class using keyboard.nextLine(), Integer.parseInt(), a for loop, if / else if / else and a do-while loop. Reset individual totals for each new customer or player; maintain overall totals. Use DecimalFormat for money. Assume positive whole numbers for quantities and nights, whole numbers for choices, and Y/N to continue.</p><p>Start with Question 1 — Guess the Number as a familiar warm-up, then try Questions 2–6. Guess the Number has no menu and uses a fixed attempt limit with an early exit. Assume guesses are whole numbers from 1 to 10.</p></section><div class="practice-grid"><section class="practice-question"><h2>Question 1 — Guess the Number</h2><h3>Description</h3><p>Create a game where the player must guess a secret number randomly generated by the computer between 1 and 10. Each player has five attempts. After each guess, tell the player whether the guess is too high, too low or correct.</p><p>If the player guesses correctly, they win and the game ends immediately. If they use all five attempts without guessing correctly, they lose and the secret number is revealed. Ask whether another player wants to play. When the program closes, display total games, wins and losses.</p><table><tr><th>Rule</th><th>Value</th></tr><tr><td>Secret number</td><td>1–10 (random)</td></tr><tr><td>Maximum attempts</td><td>5</td></tr><tr><td>Correct guess</td><td>Win and end round</td></tr></table><h3>Program requirements</h3><ol><li>Start with Player 1.</li><li>Generate a random number between 1 and 10 for each new player.</li><li>Give the player five attempts using a for loop.</li><li>Read each guess using keyboard.nextLine() and Integer.parseInt().</li><li>Use if / else if / else to check whether the guess is correct, too low or too high.</li><li>Use break to exit the for loop when the guess is correct.</li><li>Display attempts used and whether the player won or lost. Reveal the secret number if they lost.</li><li>Update overall games, wins and losses.</li><li>Ask if another player wants to play (Y/N) using a do-while loop.</li><li>Display the overall game summary.</li></ol><h3>Example output</h3><pre class="example">Player 1
+Guess a number between 1 and 10.
+Attempt 1 of 5: 3
+Too low!
+Attempt 2 of 5: 9
+Too high!
+Attempt 3 of 5: 7
+Correct! You win!
+
+PLAYER RESULTS
+Player number: 1
+Attempts used: 3
+Result: Win
+Next player? N
+
+FINAL SUMMARY
+Total games: 1
+Total wins: 1
+Total losses: 0
+Game closed.</pre><h3>How it fits the generic plan</h3><table><tr><th>Section</th><th>Guess the Number</th></tr><tr><td>Declare and initialise</td><td>Scanner, Random, overall games, wins and losses</td></tr><tr><td>Do-while</td><td>Repeat players</td></tr><tr><td>Reset variables</td><td>attemptsUsed = 0; won = false</td></tr><tr><td>Setup</td><td>Generate secret number; no menu needed</td></tr><tr><td>For loop</td><td>Five attempts</td></tr><tr><td>If / else</td><td>Compare guess with secret number; break if correct</td></tr><tr><td>Individual results</td><td>Attempts and win/loss</td></tr><tr><td>Update totals</td><td>Games, wins and losses</td></tr><tr><td>Continue</td><td>Y/N</td></tr><tr><td>Final summary</td><td>Overall game results</td></tr></table></section><section class="practice-question"><h2>Question 2 — Pizza Shop</h2><h3>Description</h3><p>A local pizza shop needs a cash till to process customer orders. Each customer can order multiple pizzas of different sizes. Ask how many pizzas they want and let them select the size of each pizza. Every valid selection adds its price to the bill and increases the pizza count. Invalid selections add no charge and do not increase the count. Print a receipt, ask whether another customer needs to be served, and display total sales when the shop closes.</p><table><tr><th>Option</th><th>Choice</th></tr><tr><td>1</td><td>Small — €5.50</td></tr><tr><td>2</td><td>Large — €9.00</td></tr></table><h3>Program requirements</h3><ol><li>Start with Customer 1.</li><li>Ask how many pizzas they want and display the menu.</li><li>Process each pizza choice using a for loop.</li><li>Calculate the bill and count valid pizzas.</li><li>Display customer number, pizzas sold and total bill.</li><li>Ask if there is another customer (Y/N).</li><li>Display total pizzas sold and money collected.</li></ol><h3>Example output</h3><pre class="example">Customer 1
+How many pizzas? 3
+Pizza 1 of 3: 1
+Pizza 2 of 3: 2
+Pizza 3 of 3: 1
+Pizzas sold: 3
+Total bill: €20.00
+Next customer? N
+FINAL SUMMARY
+Total pizzas sold: 3
+Total money collected: €20.00</pre></section><section class="practice-question"><h2>Question 3 — Treasure Hunt</h2><h3>Description</h3><p>Players explore locations to collect points. Each player decides how many locations to explore and selects one location per turn. The forest earns 10 points, the cave earns 20 and the haunted house loses 5. Start each player at zero points and count valid locations. Invalid choices affect neither value. Display individual results, ask whether another player wants to play, and show combined results when the game ends.</p><table><tr><th>Option</th><th>Choice</th></tr><tr><td>1</td><td>Forest — +10 points</td></tr><tr><td>2</td><td>Cave — +20 points</td></tr><tr><td>3</td><td>Haunted house — −5 points</td></tr></table><h3>Program requirements</h3><ol><li>Start with Player 1.</li><li>Ask how many locations to explore and display the menu.</li><li>Process each choice using a for loop.</li><li>Add or subtract points and count valid locations.</li><li>Display player number, locations explored and score.</li><li>Ask if another player wants to play (Y/N).</li><li>Display overall locations and points.</li></ol><h3>Example output</h3><pre class="example">Player 1
+How many locations? 3
+Location 1 of 3: 1 (+10)
+Location 2 of 3: 2 (+20)
+Location 3 of 3: 3 (-5)
+Locations explored: 3
+Total points: 25
+Next player? N
+FINAL SUMMARY
+Total locations: 3
+Combined points: 25</pre></section><section class="practice-question"><h2>Question 4 — Car Wash</h2><h3>Description</h3><p>A car wash needs a program to calculate customer bills. A customer can bring multiple cars and choose a different service for each. Ask how many cars need washing and display the services. Add the selected price to the bill and increase the car count for valid choices only. Print a receipt, ask whether another customer needs service, and show total cars washed and money collected when the business closes.</p><table><tr><th>Option</th><th>Choice</th></tr><tr><td>1</td><td>Basic wash — €8.00</td></tr><tr><td>2</td><td>Premium wash — €15.00</td></tr></table><h3>Program requirements</h3><ol><li>Start with Customer 1.</li><li>Ask how many cars and display the menu.</li><li>Process each service choice using a for loop.</li><li>Calculate the bill and count valid services.</li><li>Display customer number, cars washed and bill.</li><li>Ask if there is another customer (Y/N).</li><li>Display final business totals.</li></ol><h3>Example output</h3><pre class="example">Customer 1
+How many cars? 3
+Car 1 of 3: 1
+Car 2 of 3: 2
+Car 3 of 3: 5
+Invalid choice
+Cars washed: 2
+Total bill: €23.00
+Next customer? N
+FINAL SUMMARY
+Total cars washed: 2
+Total money collected: €23.00</pre></section><section class="practice-question"><h2>Question 5 — Gym Exercise Tracker</h2><h3>Description</h3><p>A gym needs to record exercises completed by members and estimate calories burned. Each member enters the number of exercise sessions completed and selects Walking, Running or Cycling for each session. Add the fixed calorie value and increase the exercise count for valid choices only. Display member results and ask whether another member wants to enter exercises. Show combined exercises and calories when the program closes.</p><table><tr><th>Option</th><th>Choice</th></tr><tr><td>1</td><td>Walking — 50 calories</td></tr><tr><td>2</td><td>Running — 100 calories</td></tr><tr><td>3</td><td>Cycling — 75 calories</td></tr></table><h3>Program requirements</h3><ol><li>Start with Member 1.</li><li>Ask how many exercises and display the menu.</li><li>Process each exercise using a for loop.</li><li>Add calories and count valid exercises.</li><li>Display member number, exercise count and calories.</li><li>Ask if there is another member (Y/N).</li><li>Display overall exercise and calorie totals.</li></ol><h3>Example output</h3><pre class="example">Member 1
+How many exercises? 3
+Exercise 1 of 3: 1
+Exercise 2 of 3: 2
+Exercise 3 of 3: 3
+Exercises completed: 3
+Calories burned: 225
+Next member? N
+FINAL SUMMARY
+Total exercises: 3
+Total calories burned: 225</pre></section><section class="practice-question"><h2>Question 6 — Hotel Booking System</h2><h3>Description</h3><p>A hotel needs a program to calculate reservation costs. Each customer can book multiple rooms and choose a different room type for each booking. Ask how many rooms they want and display the menu. For every valid room choice, ask how many nights they are staying. Multiply the nightly price by the number of nights, add the cost to the bill and increase the room count. Invalid choices add no charge or count. Print a receipt, ask whether another customer wants to book and display total rooms and money when the program closes.</p><table><tr><th>Option</th><th>Choice</th></tr><tr><td>1</td><td>Single — €50.00 per night</td></tr><tr><td>2</td><td>Double — €85.00 per night</td></tr></table><h3>Program requirements</h3><ol><li>Start with Customer 1.</li><li>Ask how many rooms and display the menu.</li><li>Process each room choice using a for loop.</li><li>Ask how many nights for each valid room.</li><li>Calculate price × nights and update totals.</li><li>Display customer number, rooms booked and bill.</li><li>Ask if there is another customer (Y/N).</li><li>Display final hotel totals.</li></ol><h3>Example output</h3><pre class="example">Customer 1
+How many rooms? 2
+Room 1 of 2: 1
+How many nights? 3
+Room cost: €150.00
+Room 2 of 2: 2
+How many nights? 2
+Room cost: €170.00
+Rooms booked: 2
+Total bill: €320.00
+Next customer? N
+FINAL SUMMARY
+Total rooms booked: 2
+Total money collected: €320.00</pre></section></div><section><h2>8. Example Learner Marking Sheet — 20 Marks</h2><p>Skills Demonstration 1 (Practical – 20%). Adapted from Learner Marking Sheet 1, page 2 of the supplied example. This is a blank practice marking sheet, not an actual student result.</p><table><tr><th>Assessment criteria</th><th>Maximum mark</th><th>Learner mark</th></tr><tr><td><b>Clearly documented source code</b><br/>Algorithm provided; intelligent use of comments.</td><td>4</td><td></td></tr><tr><td><b>Program functionality</b><br/>Working program; prudent use of print formatting.</td><td>4</td><td></td></tr><tr><td><b>Accurate programming (syntax and semantics)</b><br/>Appropriately named class, method and variables; correct data types and type conversion; no syntax or semantic errors.</td><td>8</td><td></td></tr><tr><td><b>Software testing/debugging</b><br/>Evidence of testing, documentation of problems or bugs, and screen captures or other visual/digital evidence.</td><td>4</td><td></td></tr><tr><th>Total</th><th>20</th><th></th></tr></table><h3>Practice submission checklist</h3><p>Algorithm, data dictionary, commented Java source code and testing evidence (inputs, expected and actual results, screenshots and any fixes/retests).</p><h3>Suggested breakdown of marks for revision</h3><p>The four category totals above come from the example marking sheet. The individual allocations below are suggested revision guidance, not an official sub-mark scheme.</p><table><tr><th>What to demonstrate</th><th>Marks</th><th>Self-assessment</th></tr><tr><th>Clearly documented source code</th><th>4</th><th></th></tr><tr><td>Clear step-by-step algorithm</td><td>2</td><td><input aria-label="Clear step-by-step algorithm" type="checkbox"/></td></tr><tr><td>Meaningful comments</td><td>1</td><td><input aria-label="Meaningful comments" type="checkbox"/></td></tr><tr><td>Clear code structure and indentation</td><td>1</td><td><input aria-label="Clear code structure and indentation" type="checkbox"/></td></tr><tr><th>Program functionality</th><th>4</th><th></th></tr><tr><td>Working program</td><td>2</td><td><input aria-label="Working program" type="checkbox"/></td></tr><tr><td>Correct calculations and results</td><td>1</td><td><input aria-label="Correct calculations and results" type="checkbox"/></td></tr><tr><td>Clear output and formatting</td><td>1</td><td><input aria-label="Clear output and formatting" type="checkbox"/></td></tr><tr><th>Accurate programming</th><th>8</th><th></th></tr><tr><td>Meaningful class and variable names</td><td>1</td><td><input aria-label="Meaningful class and variable names" type="checkbox"/></td></tr><tr><td>Correct data types</td><td>2</td><td><input aria-label="Correct data types" type="checkbox"/></td></tr><tr><td>Correct type conversion</td><td>2</td><td><input aria-label="Correct type conversion" type="checkbox"/></td></tr><tr><td>Correct selection statements</td><td>1</td><td><input aria-label="Correct selection statements" type="checkbox"/></td></tr><tr><td>Correct loops</td><td>1</td><td><input aria-label="Correct loops" type="checkbox"/></td></tr><tr><td>No syntax or logic errors</td><td>1</td><td><input aria-label="No syntax or logic errors" type="checkbox"/></td></tr><tr><th>Software testing and debugging</th><th>4</th><th></th></tr><tr><td>Suitable test inputs</td><td>1</td><td><input aria-label="Suitable test inputs" type="checkbox"/></td></tr><tr><td>Expected and actual results</td><td>1</td><td><input aria-label="Expected and actual results" type="checkbox"/></td></tr><tr><td>Screenshots of program running</td><td>1</td><td><input aria-label="Screenshots of program running" type="checkbox"/></td></tr><tr><td>Document bugs and retests, or confirm tests passed</td><td>1</td><td><input aria-label="Document bugs and retests, or confirm tests passed" type="checkbox"/></td></tr><tr><th>Total</th><th>20</th><th></th></tr></table></section><section><h2>9. Worked documentation example — Guess the Number</h2><p>Write the algorithm before coding. Use plain English to explain the order of operations, inputs, decisions, loops and outputs.</p><div class="purple"><h3>Algorithm example</h3><pre>START
+Create Scanner keyboard and Random objects.
+Set maximum attempts to 5.
+Set player number to 1 and overall games, wins and losses to 0.</pre></div><div class="blue"><pre>DO
+    Set won to false and attempts used to 0.
+    Generate a secret number between 1 and 10.
+    Display player number and game instructions.</pre><div class="green"><pre>    FOR each attempt from 1 to 5
+        Ask for a guess.
+        Read the guess as a String and convert it to an int.
+        Increase attempts used.
+        IF guess is outside 1 to 10
+            Display invalid guess (uses one attempt).
+        ELSE IF guess is below secret number
+            Display Too low.
+        ELSE IF guess is above secret number
+            Display Too high.
+        ELSE
+            Display Correct.
+            Set won to true.
+            Exit the FOR loop early.
+        END IF
+    END FOR</pre></div><div class="orange"><pre>    Display player number and attempts used.
+    IF won is true
+        Display Win and increase overall wins.
+    ELSE
+        Display Loss and reveal secret number.
+        Increase overall losses.
+    END IF
+    Increase overall games.</pre></div><div class="pink"><pre>    Ask Next player? (Y/N).
+    Read answer.
+    IF answer is Y or y, increase player number.
+WHILE answer is Y or y.</pre></div></div><div class="pink"><pre>Display overall games, wins and losses.
+END</pre></div><h3>Example data dictionary</h3><p>Use the names that actually appear in your own code. Name the Scanner keyboard and the for-loop counter loop.</p><table><tr><th>Identifier</th><th>Java type</th><th>Purpose</th></tr><tr><td><code>keyboard</code></td><td>Scanner</td><td>Read keyboard input</td></tr><tr><td><code>random</code></td><td>Random</td><td>Generate secret number</td></tr><tr><td><code>MAX_ATTEMPTS</code></td><td>final int</td><td>Fixed limit of five attempts</td></tr><tr><td><code>playerNumber</code></td><td>int</td><td>Current player number</td></tr><tr><td><code>totalGames</code></td><td>int</td><td>Games played across all players</td></tr><tr><td><code>totalWins</code></td><td>int</td><td>Overall wins</td></tr><tr><td><code>totalLosses</code></td><td>int</td><td>Overall losses</td></tr><tr><td><code>secretNumber</code></td><td>int</td><td>Hidden number for current game</td></tr><tr><td><code>won</code></td><td>boolean</td><td>Whether current player won</td></tr><tr><td><code>attemptsUsed</code></td><td>int</td><td>Attempts used in current game</td></tr><tr><td><code>loop</code></td><td>int</td><td>Loop counter</td></tr><tr><td><code>guessText</code></td><td>String</td><td>Guess before conversion</td></tr><tr><td><code>guess</code></td><td>int</td><td>Converted guess</td></tr><tr><td><code>again</code></td><td>String</td><td>Y/N response</td></tr></table><h3>Example testing table</h3><p>Temporarily fix the secret number to 7 for predictable tests, then restore random generation. Actual results and screenshots must come from running your own program.</p><table><tr><th>Test</th><th>Input</th><th>Expected result</th><th>Actual result / pass or fail</th></tr><tr><td>Correct guess</td><td>7</td><td>Win after 1 attempt</td><td></td></tr><tr><td>Low, high, correct</td><td>3, 9, 7</td><td>Too low, too high, win after 3 attempts</td><td></td></tr><tr><td>Loss</td><td>1, 2, 3, 4, 5</td><td>Loss after 5 attempts; reveal 7</td><td></td></tr><tr><td>Invalid guess</td><td>11, 7</td><td>Invalid guess; win after 2 attempts</td><td></td></tr><tr><td>Repeat and totals</td><td>Win; y; lose; N</td><td>Player 2 starts fresh; 2 games, 1 win, 1 loss</td><td></td></tr></table><h3>Debugging record</h3><table><tr><th>Problem found</th><th>Correction</th><th>Retest result</th></tr><tr><td>Example: attempts did not reset</td><td>Move attemptsUsed = 0 inside do-while</td><td>Run two games and record actual result</td></tr></table><p>This is an illustrative bug, not a claim that a program was tested. Include your own screenshots and evidence.</p></section></main></html>
